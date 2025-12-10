@@ -11,9 +11,9 @@ local ui = require("ocaml.ui")
 table.unpack = table.unpack or unpack
 
 local function get_server()
-  local clients = vim.lsp.get_clients({ name = "ocamllsp" })
+  local clients = vim.lsp.get_clients({ name = "ocaml_ocamllsp" })
   for _, client in ipairs(clients) do
-    if client.name == "ocamllsp" then
+    if client.name == "ocaml_ocamllsp" then
       return client
     end
   end
